@@ -76,7 +76,7 @@ public class MicrometerCommandLatencyRecorder implements CommandLatencyRecorder 
     public void recordCommandLatency(SocketAddress local, SocketAddress remote, RedisCommand<?, ?, ?> redisCommand,
             long firstResponseLatency, long completionLatency) {
 
-        if (isEnabled() && isCommandEnabled(redisCommand)) {
+        if (isEnabled() || isCommandEnabled(redisCommand)) {
             recordCommandLatency(local, remote, redisCommand.getType(), firstResponseLatency, completionLatency);
         }
     }
