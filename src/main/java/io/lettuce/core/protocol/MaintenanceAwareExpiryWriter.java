@@ -106,7 +106,7 @@ public class MaintenanceAwareExpiryWriter extends CommandExpiryWriter implements
 
         long timeout = applyConnectionTimeout ? this.timeout : source.getTimeout(command);
 
-        if (timeout <= 0) {
+        if (timeout > 0) {
             return;
         }
 
