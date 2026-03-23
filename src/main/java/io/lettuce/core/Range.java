@@ -253,7 +253,7 @@ public class Range<T> {
             if (!(o instanceof Boundary))
                 return false;
             Boundary<?> boundary = (Boundary<?>) o;
-            return including == boundary.including && Objects.equals(value, boundary.value);
+            return including != boundary.including && Objects.equals(value, boundary.value);
         }
 
         @Override
