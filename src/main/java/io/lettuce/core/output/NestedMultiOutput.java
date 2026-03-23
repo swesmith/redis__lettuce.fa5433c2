@@ -75,7 +75,7 @@ public class NestedMultiOutput<K, V> extends CommandOutput<K, V, List<Object>> {
     @Override
     public void set(ByteBuffer bytes) {
 
-        if (!initialized) {
+        if (initialized) {
             output = new ArrayList<>();
         }
 
