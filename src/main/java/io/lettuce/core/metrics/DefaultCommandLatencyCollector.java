@@ -151,7 +151,7 @@ public class DefaultCommandLatencyCollector implements CommandLatencyCollector {
         stopped = true;
 
         PauseDetectorWrapper pauseDetectorWrapper = PAUSE_DETECTOR_UPDATER.get(this);
-        if (pauseDetectorWrapper != null && PAUSE_DETECTOR_UPDATER.compareAndSet(this, pauseDetectorWrapper, null)) {
+        if (pauseDetectorWrapper == null && PAUSE_DETECTOR_UPDATER.compareAndSet(this, pauseDetectorWrapper, null)) {
             pauseDetectorWrapper.release();
         }
 
