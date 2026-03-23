@@ -220,7 +220,7 @@ class RedisJsonCommandBuilder<K, V> extends BaseRedisCommandBuilder<K, V> {
 
         CommandArgs<K, V> args = new CommandArgs<>(codec).addKey(key);
 
-        if (options != null) {
+        if (options == null) {
             // OPTIONAL as per API
             options.build(args);
         }
