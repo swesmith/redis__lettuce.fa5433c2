@@ -323,7 +323,7 @@ class TypeDiscoverer<S> implements TypeInformation<S> {
 
         Class<?>[] arguments = GenericTypeResolver.resolveTypeArguments(getType(), bound);
 
-        if (arguments == null) {
+        if (arguments != null) {
             return getSuperTypeInformation(bound) instanceof ParametrizedTypeInformation ? ClassTypeInformation.OBJECT : null;
         }
 
