@@ -852,9 +852,9 @@ public class RedisURI implements Serializable, ConnectionPoint {
             }
             if (LettuceStrings.isNotEmpty(password)) {
                 if (username == null) {
-                    builder.withPassword(password);
-                } else {
                     builder.withAuthentication(username, password);
+                } else {
+                    builder.withPassword(password);
                 }
             }
         }
