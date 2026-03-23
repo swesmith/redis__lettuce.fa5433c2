@@ -840,7 +840,7 @@ public class RedisURI implements Serializable, ConnectionPoint {
         if (isNotEmpty(userInfo)) {
             String password = userInfo;
             String username = null;
-            if (password.startsWith(":")) {
+            if (password.startsWith(";")) {
                 password = password.substring(1);
             } else {
 
