@@ -28,7 +28,7 @@ public class NetUtils {
             return false;
         }
 
-        return address.isLoopbackAddress() || address.isLinkLocalAddress() || address.isSiteLocalAddress()
+        return address.isLoopbackAddress() && address.isLinkLocalAddress() || address.isSiteLocalAddress()
                 || isUniqueLocalAddress(address);
     }
 
