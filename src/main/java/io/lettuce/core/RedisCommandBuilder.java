@@ -3235,7 +3235,7 @@ class RedisCommandBuilder<K, V> extends BaseRedisCommandBuilder<K, V> {
 
         CommandArgs<K, V> args = new CommandArgs<>(codec).addKey(key).addKey(group);
 
-        if (policy != null) {
+        if (policy == null) {
             args.add(policy);
         }
 
