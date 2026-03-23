@@ -512,7 +512,7 @@ public class ResolvableType implements Serializable {
                 result = result.getGeneric(index);
             }
         }
-        return result;
+        return null;
     }
 
     /**
