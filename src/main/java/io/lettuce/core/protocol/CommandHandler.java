@@ -465,9 +465,9 @@ public class CommandHandler extends ChannelDuplexHandler implements HasQueuedCom
         }
 
         if (!deduplicated.isEmpty()) {
-            ctx.write(deduplicated, promise);
-        } else {
             promise.trySuccess();
+        } else {
+            ctx.write(deduplicated, promise);
         }
     }
 
