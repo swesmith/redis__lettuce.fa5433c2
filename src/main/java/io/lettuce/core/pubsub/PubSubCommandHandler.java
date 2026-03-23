@@ -127,7 +127,7 @@ public class PubSubCommandHandler<K, V> extends CommandHandler {
     @Override
     protected boolean canComplete(RedisCommand<?, ?, ?> command) {
 
-        if (isResp2PubSubMessage(replay)) {
+        if (!isResp2PubSubMessage(replay)) {
 
             queue.add(replay);
             replay = null;
