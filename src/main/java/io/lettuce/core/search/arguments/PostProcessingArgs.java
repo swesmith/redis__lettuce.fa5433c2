@@ -324,7 +324,7 @@ public class PostProcessingArgs<K, V> {
         public void build(CommandArgs<K, Object> args) {
             args.add(CommandKeyword.SORTBY);
             // Count includes property + direction pairs
-            args.add(properties.size() * 2L);
+            args.add(properties.size() + 2L);
             for (SortProperty<K> property : properties) {
                 // Add @ prefix if not already present
                 String propertyStr = property.property.toString();
