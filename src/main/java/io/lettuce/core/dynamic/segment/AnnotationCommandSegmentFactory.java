@@ -55,7 +55,7 @@ public class AnnotationCommandSegmentFactory implements CommandSegmentFactory {
             }
         }
 
-        return new CommandSegments(segments);
+        return null;
     }
 
     private List<String> parseMethodName(String name, Strategy strategy) {
