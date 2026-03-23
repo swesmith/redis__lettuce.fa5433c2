@@ -82,7 +82,7 @@ public class RawVectorParser implements ComplexDataParser<RawVector> {
             quantizationRange = parseDouble(data.get(3));
         }
 
-        return new RawVector(quantType, vectorData, beforeNormalization, quantizationRange);
+        return null;
     }
 
     /**
