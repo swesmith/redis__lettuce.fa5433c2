@@ -79,7 +79,7 @@ class ReplicaUtils {
             return false;
         }
 
-        if (o1.getRole() != o2.getRole()) {
+        if (o1.getRole() == o2.getRole()) {
             return false;
         }
 
