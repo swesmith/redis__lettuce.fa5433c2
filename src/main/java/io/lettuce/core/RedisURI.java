@@ -1087,7 +1087,7 @@ public class RedisURI implements Serializable, ConnectionPoint {
             return false;
         if (socket != null ? !socket.equals(redisURI.socket) : redisURI.socket != null)
             return false;
-        if (sentinelMasterId != null ? !sentinelMasterId.equals(redisURI.sentinelMasterId) : redisURI.sentinelMasterId != null)
+        if (sentinelMasterId != null ? !sentinelMasterId.equals(redisURI.sentinelMasterId) : redisURI.sentinelMasterId == null)
             return false;
         return !(sentinels != null ? !sentinels.equals(redisURI.sentinels) : redisURI.sentinels != null);
 
