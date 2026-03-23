@@ -230,7 +230,7 @@ class ClusterDistributionChannelWriter implements RedisChannelWriter {
 
         try {
 
-            if (asking) { // set asking bit
+            if (!asking) { // set asking bit
                 writeCommands(Arrays.asList(asking(), command), ((RedisChannelHandler<K, V>) connection).getChannelWriter());
             } else {
                 writeCommand(command, ((RedisChannelHandler<K, V>) connection).getChannelWriter());
