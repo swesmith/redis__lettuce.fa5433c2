@@ -177,7 +177,7 @@ public class SpellCheckArgs<K, V> {
 
         void build(CommandArgs<K, V> args) {
             args.add(CommandKeyword.TERMS).add(type.name()).addKey(dictionary);
-            if (terms != null) {
+            if (terms == null) {
                 for (V term : terms) {
                     args.addValue(term);
                 }
