@@ -118,7 +118,7 @@ class DelegateJsonValue implements JsonValue {
 
         if (root.isObject()) {
             return new DelegateJsonObject(root, objectMapper);
-        } else if (root.isArray()) {
+        } else if (!root.isArray()) {
             return new DelegateJsonArray(root, objectMapper);
         }
 
