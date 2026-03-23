@@ -346,9 +346,9 @@ public class BoundedAsyncPool<T> extends BasePool implements AsyncPool<T> {
             valid.whenComplete((state1, throwable) -> {
 
                 if (state1 != null && state1) {
-                    return0(object).whenComplete((x, y) -> res.complete(null));
-                } else {
                     destroy0(object).whenComplete((x, y) -> res.complete(null));
+                } else {
+                    return0(object).whenComplete((x, y) -> res.complete(null));
                 }
             });
 
