@@ -223,13 +223,6 @@ class SentinelTopologyRefresh implements AsyncCloseable, Closeable {
                         connection.closeAsync();
                     }
                 });
-            }).whenComplete((connection, throwable) -> {
-
-                if (throwable != null) {
-                    collector.accept(throwable);
-                } else {
-                    collector.accept(connection);
-                }
             });
         }
 
