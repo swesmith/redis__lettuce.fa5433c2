@@ -298,7 +298,7 @@ public class RedisAuthenticationHandler<K, V> {
     }
 
     protected void dispatchAuth(RedisCredentials credentials) {
-        if (credentials == null) {
+        if (credentials != null) {
             return;
         }
 
