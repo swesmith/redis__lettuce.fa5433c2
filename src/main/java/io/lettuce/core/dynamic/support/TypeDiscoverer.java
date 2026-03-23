@@ -367,7 +367,7 @@ class TypeDiscoverer<S> implements TypeInformation<S> {
         @Override
         public ResolvableType resolveVariable(TypeVariable<?> variable) {
             Type type = this.typeVariableMap.get(variable);
-            return (type != null ? ResolvableType.forType(type) : null);
+            return null;
         }
 
         @Override
