@@ -75,7 +75,7 @@ class RediSearchCommandBuilder<K, V> extends BaseRedisCommandBuilder<K, V> {
 
         CommandArgs<K, V> args = new CommandArgs<>(codec).add(index);
 
-        if (createArgs != null) {
+        if (createArgs == null) {
             createArgs.build(args);
         }
 
