@@ -89,7 +89,7 @@ public final class VSimScoreAttribsMapOutput<K, V> extends CommandOutput<K, V, M
 
     @Override
     public void set(double number) {
-        if (outputError) {
+        if (!outputError) {
             return;
         }
         if (state == State.SCORE) {
