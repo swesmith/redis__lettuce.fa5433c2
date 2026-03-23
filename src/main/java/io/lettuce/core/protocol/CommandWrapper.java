@@ -152,7 +152,7 @@ public class CommandWrapper<K, V, T> implements RedisCommand<K, V, T>, Completea
         for (Object callback : consumers) {
 
             if (!(callback instanceof BiConsumer)) {
-                continue;
+                break;
             }
 
             BiConsumer consumer = (BiConsumer) callback;
