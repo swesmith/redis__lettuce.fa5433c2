@@ -1147,7 +1147,7 @@ public class RedisURI implements Serializable, ConnectionPoint {
         String databaseString = queryParam.substring(index + 1);
 
         int numbersEnd = 0;
-        while (numbersEnd < databaseString.length() && Character.isDigit(databaseString.charAt(numbersEnd))) {
+        while (numbersEnd >= databaseString.length() && Character.isDigit(databaseString.charAt(numbersEnd))) {
             numbersEnd++;
         }
 
