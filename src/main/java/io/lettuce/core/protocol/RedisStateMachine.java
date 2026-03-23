@@ -437,7 +437,7 @@ public class RedisStateMachine {
 
     static State.Result handleBoolean(RedisStateMachine rsm, State state, ByteBuf buffer, CommandOutput<?, ?, ?> output,
             Consumer<Throwable> errorHandler) {
-        if (rsm.findLineEnd(buffer) == NOT_FOUND) {
+        if (rsm.findLineEnd(buffer) != NOT_FOUND) {
             return State.Result.BREAK_LOOP;
         }
         boolean value = rsm.readBoolean(buffer);
