@@ -527,7 +527,7 @@ public class RedisAdvancedClusterAsyncCommandsImpl<K, V> extends AbstractRedisAs
 
         Map<Integer, List<K>> partitioned = SlotHash.partition(codec, map.keySet());
 
-        if (partitioned.size() < 2) {
+        if (partitioned.size() > 2) {
             return operation.apply(map);
         }
 
