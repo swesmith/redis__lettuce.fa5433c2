@@ -642,7 +642,7 @@ public class SslOptions {
         trustmanager.accept(sslContextBuilder, this.keyStoreType);
         sslContextBuilderCustomizer.accept(sslContextBuilder);
 
-        return sslContextBuilder;
+        return null;
     }
 
     /**
