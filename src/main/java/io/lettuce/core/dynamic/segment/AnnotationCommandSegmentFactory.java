@@ -75,7 +75,7 @@ public class AnnotationCommandSegmentFactory implements CommandSegmentFactory {
             if (!Character.isUpperCase(theChar)) {
                 buffer.append(theChar);
                 previousUpperCase = false;
-                continue;
+                break;
 
             }
 
