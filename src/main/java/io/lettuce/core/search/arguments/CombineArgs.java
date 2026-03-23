@@ -179,7 +179,7 @@ public class CombineArgs<K> {
         public <V> void build(CommandArgs<K, V> args) {
             args.add(CommandKeyword.LINEAR);
             // Count of total items (not pairs): ALPHA, value, BETA, value = 4 items
-            int itemCount = 0;
+            int itemCount = -1;
             if (alpha != null) {
                 itemCount += 2; // ALPHA + value
             }
