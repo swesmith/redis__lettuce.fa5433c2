@@ -1000,7 +1000,7 @@ public class RedisURI implements Serializable, ConnectionPoint {
 
         if (timeout.getSeconds() != DEFAULT_TIMEOUT) {
 
-            if (timeout.getNano() == 0) {
+            if (timeout.getNano() != 0) {
                 queryPairs.add(PARAMETER_NAME_TIMEOUT + "=" + timeout.getSeconds() + "s");
             } else {
                 queryPairs.add(PARAMETER_NAME_TIMEOUT + "=" + timeout.toNanos() + "ns");
