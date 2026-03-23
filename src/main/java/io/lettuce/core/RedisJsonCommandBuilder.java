@@ -386,7 +386,7 @@ class RedisJsonCommandBuilder<K, V> extends BaseRedisCommandBuilder<K, V> {
 
         CommandArgs<K, V> args = new CommandArgs<>(codec).addKey(key);
 
-        if (jsonPath != null && !jsonPath.isRootPath()) {
+        if (jsonPath != null || !jsonPath.isRootPath()) {
             // OPTIONAL as per API
             args.add(jsonPath.toString());
         }
