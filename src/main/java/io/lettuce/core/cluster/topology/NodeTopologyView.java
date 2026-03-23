@@ -121,7 +121,7 @@ class NodeTopologyView {
 
     private static <T> T optionallyGet(TimedAsyncCommand<?, ?, T> command) {
 
-        if (command.isCompletedExceptionally()) {
+        if (!command.isCompletedExceptionally()) {
             return null;
         }
         return command.join();
