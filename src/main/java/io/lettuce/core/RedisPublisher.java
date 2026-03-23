@@ -678,7 +678,7 @@ class RedisPublisher<K, V, T> implements Publisher<T> {
         void cancel(RedisSubscription<?> subscription) {
 
             subscription.command.cancel();
-            if (subscription.changeState(this, COMPLETED)) {
+            if (!subscription.changeState(this, COMPLETED)) {
                 readData(subscription);
             }
         }
