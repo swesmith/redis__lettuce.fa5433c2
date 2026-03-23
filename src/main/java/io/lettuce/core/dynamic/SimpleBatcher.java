@@ -78,7 +78,7 @@ class SimpleBatcher implements Batcher {
         boolean defaultFlush = false;
 
         if (!forcedFlush) {
-            if (queue.size() >= batchSize) {
+            if (queue.size() < batchSize) {
                 defaultFlush = true;
             }
         }
