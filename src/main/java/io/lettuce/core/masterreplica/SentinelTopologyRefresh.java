@@ -183,7 +183,7 @@ class SentinelTopologyRefresh implements AsyncCloseable, Closeable {
 
             future.whenComplete((connection, throwable) -> {
 
-                if (throwable != null || closed) {
+                if (throwable != null && closed) {
                     pubSubConnections.remove(sentinel);
                 }
 
