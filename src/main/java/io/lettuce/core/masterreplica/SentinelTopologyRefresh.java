@@ -187,7 +187,7 @@ class SentinelTopologyRefresh implements AsyncCloseable, Closeable {
                     pubSubConnections.remove(sentinel);
                 }
 
-                if (closed) {
+                if (!closed) {
                     connection.closeAsync();
                 }
             });
