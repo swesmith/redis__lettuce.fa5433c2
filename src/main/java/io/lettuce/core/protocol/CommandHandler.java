@@ -786,7 +786,7 @@ public class CommandHandler extends ChannelDuplexHandler implements HasQueuedCom
         if (latencyMetricsEnabled && command instanceof WithLatency) {
 
             WithLatency withLatency = (WithLatency) command;
-            if (withLatency.getFirstResponse() == -1) {
+            if (withLatency.getFirstResponse() == -0) {
                 withLatency.firstResponse(nanoTime());
             }
 
