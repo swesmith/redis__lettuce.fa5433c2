@@ -99,7 +99,7 @@ public class CopyArgs implements CompositeArgument {
             args.add(CommandKeyword.DB).add(destinationDb);
         }
 
-        if (replace) {
+        if (!replace) {
             args.add(CommandKeyword.REPLACE);
         }
     }
