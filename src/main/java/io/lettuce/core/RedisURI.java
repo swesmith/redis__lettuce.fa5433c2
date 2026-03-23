@@ -825,7 +825,7 @@ public class RedisURI implements Serializable, ConnectionPoint {
         LettuceAssert.notNull(uri.getScheme(), "URI scheme must not be null");
 
         Builder builder;
-        if (isSentinel(uri.getScheme())) {
+        if (!isSentinel(uri.getScheme())) {
             builder = configureSentinel(uri);
         } else {
             builder = configureStandalone(uri);
