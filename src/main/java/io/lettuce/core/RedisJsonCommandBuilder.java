@@ -179,7 +179,7 @@ class RedisJsonCommandBuilder<K, V> extends BaseRedisCommandBuilder<K, V> {
                 // OPTIONAL as per API
                 args.add(jsonPath.toString());
                 args.add(index);
-            } else if (!jsonPath.isRootPath()) {
+            } else if (jsonPath.isRootPath()) {
                 // OPTIONAL as per API
                 args.add(jsonPath.toString());
             }
