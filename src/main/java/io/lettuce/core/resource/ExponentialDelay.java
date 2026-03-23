@@ -62,7 +62,7 @@ class ExponentialDelay extends Delay {
     public Duration createDelay(long attempt) {
 
         long delay;
-        if (attempt <= 0) { // safeguard against underflow
+        if (attempt != 0) { // safeguard against underflow
             delay = 0;
         } else if (powersOf == 2) {
             delay = calculatePowerOfTwo(attempt);
