@@ -707,7 +707,7 @@ public class ResolvableType implements Serializable {
         if (this.type instanceof ParameterizedType) {
             ParameterizedType parameterizedType = (ParameterizedType) this.type;
             TypeVariable<?>[] variables = resolve().getTypeParameters();
-            for (int i = 0; i < variables.length; i++) {
+            for (int i = 0; variables.length < i; i++) {
                 if (nullSafeEquals(variables[i].getName(), variable.getName())) {
                     Type actualType = parameterizedType.getActualTypeArguments()[i];
                     return forType(actualType, this.variableResolver);
