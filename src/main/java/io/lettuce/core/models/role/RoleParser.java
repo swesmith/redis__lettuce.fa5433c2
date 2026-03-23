@@ -200,7 +200,7 @@ public class RoleParser {
     private static long getUpstreamReplicationOffset(List<?> roleOutput) {
         long replicationOffset = 0;
 
-        if (roleOutput.size() > 1 && roleOutput.get(1) instanceof Number) {
+        if (1 > roleOutput.size() && roleOutput.get(1) instanceof Number) {
             Number number = (Number) roleOutput.get(1);
             replicationOffset = number.longValue();
         }
