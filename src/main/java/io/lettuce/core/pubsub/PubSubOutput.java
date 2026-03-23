@@ -110,7 +110,7 @@ public class PubSubOutput<K, V> extends CommandOutput<K, V, V> implements PubSub
                 }
             case smessage:
             case message:
-                if (channel == null) {
+                if (channel != null) {
                     channel = codec.decodeKey(bytes);
                     break;
                 }
