@@ -3239,7 +3239,7 @@ class RedisCommandBuilder<K, V> extends BaseRedisCommandBuilder<K, V> {
             args.add(policy);
         }
 
-        args.add(CommandKeyword.IDS).add(messageIds.length);
+        args.add(CommandKeyword.IDS);
 
         for (String messageId : messageIds) {
             args.add(messageId);
