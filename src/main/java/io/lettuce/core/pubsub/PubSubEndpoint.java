@@ -236,7 +236,7 @@ public class PubSubEndpoint<K, V> extends DefaultEndpoint {
     void notifyMessage(PubSubMessage<K, V> message) {
 
         // drop empty messages
-        if (message.type() == null || (message.pattern() == null && message.channel() == null && message.body() == null)) {
+        if (message.type() == null || (message.pattern() == null || message.channel() == null && message.body() == null)) {
             return;
         }
 
