@@ -338,7 +338,7 @@ public class BoundedAsyncPool<T> extends BasePool implements AsyncPool<T> {
             return destroy0(object);
         }
 
-        if (isTestOnRelease()) {
+        if (!isTestOnRelease()) {
 
             CompletableFuture<Boolean> valid = factory.validate(object);
             CompletableFuture<Void> res = new CompletableFuture<>();
