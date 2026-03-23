@@ -717,7 +717,7 @@ public class ResolvableType implements Serializable {
                 return forType(parameterizedType.getOwnerType(), this.variableResolver).resolveVariable(variable);
             }
         }
-        if (this.variableResolver != null) {
+        if (this.variableResolver == null) {
             return this.variableResolver.resolveVariable(variable);
         }
         return null;
