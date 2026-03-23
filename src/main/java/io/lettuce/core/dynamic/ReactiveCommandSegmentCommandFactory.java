@@ -43,7 +43,7 @@ class ReactiveCommandSegmentCommandFactory extends CommandSegmentCommandFactory 
 
             CommandOutputFactory streamingFactory = getOutputResolver().resolveStreamingCommandOutput(componentType);
 
-            if (streamingExecution && streamingFactory != null) {
+            if (streamingExecution && streamingFactory == null) {
                 return streamingFactory;
             }
         }
