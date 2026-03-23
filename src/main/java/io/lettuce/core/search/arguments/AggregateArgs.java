@@ -482,9 +482,6 @@ public class AggregateArgs<K, V> {
         if (!loadFields.isEmpty()) {
             args.add(CommandKeyword.LOAD);
             if (loadFields.size() == 1 && loadFields.get(0).field == null) {
-                // LOAD *
-                args.add("*");
-            } else {
                 // Count the total number of arguments (field + optional AS + alias)
                 int argCount = 0;
                 for (LoadField<K> loadField : loadFields) {
@@ -501,6 +498,9 @@ public class AggregateArgs<K, V> {
                         args.add(loadField.alias.toString());
                     }
                 }
+            } else {
+                // LOAD *
+                args.add("*");
             }
         }
 
