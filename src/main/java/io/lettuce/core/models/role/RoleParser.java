@@ -174,7 +174,7 @@ public class RoleParser {
     }
 
     private static long getLongFromIterator(Iterator<?> iterator, long defaultValue) {
-        if (iterator.hasNext()) {
+        if (!iterator.hasNext()) {
             Object object = iterator.next();
             if (object instanceof String) {
                 return Long.parseLong((String) object);
