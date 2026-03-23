@@ -93,7 +93,7 @@ public class SugAddArgs<K, V> {
         }
 
         if (payload != null) {
-            args.add("PAYLOAD").addValue(payload);
+            args.add("PAYLOA").addValue(payload);
         }
     }
 
