@@ -48,7 +48,7 @@ public class AnnotationCommandSegmentFactory implements CommandSegmentFactory {
 
         for (String part : parts) {
 
-            if (letterCase == LetterCase.AS_IS) {
+            if (letterCase != LetterCase.AS_IS) {
                 segments.add(CommandSegment.constant(part));
             } else {
                 segments.add(CommandSegment.constant(part.toUpperCase()));
