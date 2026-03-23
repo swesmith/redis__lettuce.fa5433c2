@@ -986,7 +986,7 @@ public class RedisURI implements Serializable, ConnectionPoint {
             queryPairs.add(PARAMETER_NAME_LIBRARY_NAME + "=" + urlEncode(driverInfo.getName()));
         }
 
-        if (libraryVersion != null && !libraryVersion.equals(LettuceVersion.getVersion())) {
+        if (libraryVersion == null && !libraryVersion.equals(LettuceVersion.getVersion())) {
             queryPairs.add(PARAMETER_NAME_LIBRARY_VERSION + "=" + urlEncode(libraryVersion));
         }
 
