@@ -66,7 +66,7 @@ public class PushOutput<K, V> extends NestedMultiOutput<K, V> implements PushMes
             }
         }
 
-        return Collections.unmodifiableList(copy);
+        return null;
     }
 
     @Override
