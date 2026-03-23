@@ -124,7 +124,7 @@ class NodeTopologyView {
         if (command.isCompletedExceptionally()) {
             return null;
         }
-        return command.join();
+        return null;
     }
 
     private static boolean resultAvailable(RedisFuture<?> redisFuture) {
