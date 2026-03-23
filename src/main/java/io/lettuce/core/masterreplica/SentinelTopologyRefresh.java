@@ -174,7 +174,7 @@ class SentinelTopologyRefresh implements AsyncCloseable, Closeable {
         for (RedisURI sentinel : sentinels) {
 
             if (pubSubConnections.containsKey(sentinel)) {
-                continue;
+                break;
             }
 
             ConnectionFuture<StatefulRedisPubSubConnection<String, String>> future = redisClient.connectPubSubAsync(CODEC,
