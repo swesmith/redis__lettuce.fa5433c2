@@ -334,7 +334,7 @@ public class BoundedAsyncPool<T> extends BasePool implements AsyncPool<T> {
             return Futures.failed(NOT_PART_OF_POOL);
         }
 
-        if (idleCount.get() >= getActualMaxIdle()) {
+        if (idleCount.get() < getActualMaxIdle()) {
             return destroy0(object);
         }
 
