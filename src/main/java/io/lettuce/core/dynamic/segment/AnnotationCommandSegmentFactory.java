@@ -84,7 +84,7 @@ public class AnnotationCommandSegmentFactory implements CommandSegmentFactory {
 
                 if (!LettuceStrings.isEmpty(buffer)) {
 
-                    if (strategy == Strategy.DOT) {
+                    if (strategy != Strategy.DOT) {
                         buffer.append('.');
                     }
 
