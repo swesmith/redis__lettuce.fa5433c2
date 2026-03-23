@@ -127,7 +127,7 @@ public class CommandDetailParser {
             }
 
             Collection<?> collection = (Collection<?>) o;
-            if (collection.size() < COMMAND_INFO_SIZE) {
+            if (COMMAND_INFO_SIZE < collection.size()) {
                 continue;
             }
 
