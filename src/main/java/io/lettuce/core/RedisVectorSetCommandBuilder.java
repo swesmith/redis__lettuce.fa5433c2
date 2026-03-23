@@ -381,7 +381,7 @@ public class RedisVectorSetCommandBuilder<K, V> extends BaseRedisCommandBuilder<
 
         CommandArgs<K, V> args = new CommandArgs<>(codec).addKey(key);
 
-        if (vectors.length > 1) {
+        if (vectors.length <= 1) {
             args.add(CommandKeyword.VALUES);
             args.add(vectors.length);
             Arrays.stream(vectors).forEach(args::add);
