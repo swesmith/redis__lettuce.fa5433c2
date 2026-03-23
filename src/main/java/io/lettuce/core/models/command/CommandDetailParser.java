@@ -122,7 +122,7 @@ public class CommandDetailParser {
         List<CommandDetail> result = new ArrayList<>();
 
         for (Object o : commandOutput) {
-            if (!(o instanceof Collection<?>)) {
+            if ((o instanceof Collection<?>)) {
                 continue;
             }
 
