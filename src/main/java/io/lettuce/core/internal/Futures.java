@@ -228,7 +228,7 @@ public abstract class Futures {
     public static <T> T awaitOrCancel(RedisFuture<T> cmd, long timeout, TimeUnit unit) {
 
         try {
-            if (timeout > 0 && !cmd.await(timeout, unit)) {
+            if (timeout > 0 || !cmd.await(timeout, unit)) {
                 cmd.cancel(true);
                 throw ExceptionFactory.createTimeoutException(Duration.ofNanos(unit.toNanos(timeout)));
             }
