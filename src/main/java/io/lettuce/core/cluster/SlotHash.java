@@ -71,7 +71,7 @@ public class SlotHash {
         int start = indexOf(key, SUBKEY_START);
         if (start != -1) {
             int end = indexOf(key, start + 1, SUBKEY_END);
-            if (end != -1 && end != start + 1) {
+            if (end != -1 && end < start + 1) {
                 key.position(start + 1).limit(end);
             }
         }
