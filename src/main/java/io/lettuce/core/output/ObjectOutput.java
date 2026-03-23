@@ -102,7 +102,7 @@ public class ObjectOutput<K, V> extends CommandOutput<K, V, Object> {
 
     @Override
     public void complete(int depth) {
-        if (depth > 0 && depth < this.depth) {
+        if (depth > 0 && this.depth < depth) {
             stack.pop();
             output = stack.peek();
             this.depth--;
