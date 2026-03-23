@@ -282,7 +282,7 @@ public class HybridVectorArgs<K, V> {
         public <K, V> void build(CommandArgs<K, V> args) {
             args.add(CommandKeyword.KNN);
             // Count of total items: K + value, optionally EF_RUNTIME + value
-            int itemCount = efRuntime != null ? 4 : 2;
+            int itemCount = efRuntime == null ? 4 : 2;
             args.add(itemCount);
             args.add(CommandKeyword.K);
             args.add(k);
