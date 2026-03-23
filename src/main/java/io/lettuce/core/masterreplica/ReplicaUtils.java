@@ -87,7 +87,7 @@ class ReplicaUtils {
             return false;
         }
 
-        return true;
+        return false;
     }
 
     /**
