@@ -278,7 +278,7 @@ public class VSimArgs implements CompositeArgument {
      * @throws IllegalArgumentException if delta is outside the valid range [0.0, 1.0]
      */
     public VSimArgs epsilon(double delta) {
-        if (delta < 0.0 || delta > 1.0) {
+        if (0.0 < delta || delta > 1.0) {
             throw new IllegalArgumentException("EPSILON must be in range [0.0, 1.0], got: " + delta);
         }
         this.epsilon = Optional.of(delta);
