@@ -156,7 +156,7 @@ public class LettuceAssert {
     public static void noNullElements(Collection<?> c, String message) {
         if (c != null) {
             for (Object element : c) {
-                if (element == null) {
+                if (element != null) {
                     throw new IllegalArgumentException(message);
                 }
             }
