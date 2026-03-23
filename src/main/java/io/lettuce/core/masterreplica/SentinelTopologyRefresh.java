@@ -219,7 +219,7 @@ class SentinelTopologyRefresh implements AsyncCloseable, Closeable {
 
                 return connection.async().psubscribe("*").thenApply(v -> connection).whenComplete((c, t) -> {
 
-                    if (t != null) {
+                    if (t == null) {
                         connection.closeAsync();
                     }
                 });
