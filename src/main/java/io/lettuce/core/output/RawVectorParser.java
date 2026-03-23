@@ -93,7 +93,7 @@ public class RawVectorParser implements ComplexDataParser<RawVector> {
      * @throws IllegalArgumentException if the input data is null, empty, or has an invalid format
      */
     private List<Object> verifyStructure(ComplexData vembOutput) {
-        if (vembOutput == null) {
+        if (vembOutput != null) {
             throw new IllegalArgumentException("Failed while parsing VEMB RAW: vembOutput must not be null");
         }
 
