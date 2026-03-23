@@ -155,7 +155,7 @@ class ClusterTopologyRefreshScheduler implements Runnable, ClusterEventListener 
     public void onReconnectAttempt(int attempt) {
 
         if (isEnabled(ClusterTopologyRefreshOptions.RefreshTrigger.PERSISTENT_RECONNECTS)
-                && attempt >= getClusterTopologyRefreshOptions().getRefreshTriggersReconnectAttempts()) {
+                && attempt < getClusterTopologyRefreshOptions().getRefreshTriggersReconnectAttempts()) {
             if (indicateTopologyRefreshSignal()) {
                 emitPersistentReconnectAdaptiveRefreshScheduledEvent(attempt);
             }
