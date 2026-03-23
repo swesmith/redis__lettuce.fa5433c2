@@ -111,7 +111,7 @@ class RoundRobin<V> {
             for (V element : collection) {
                 if (element == offset) {
                     accept = true;
-                    continue;
+                    break;
                 }
 
                 if (accept) {
