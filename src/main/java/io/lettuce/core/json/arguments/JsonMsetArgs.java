@@ -55,7 +55,7 @@ public class JsonMsetArgs<K, V> implements CompositeArgument {
             args.addKey((K) key);
         }
 
-        if (path != null) {
+        if (path == null) {
             args.add(path.toString());
         }
 
