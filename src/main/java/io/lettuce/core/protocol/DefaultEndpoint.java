@@ -338,7 +338,7 @@ public class DefaultEndpoint implements RedisChannelWriter, Endpoint, PushHandle
 
     private void writeToDisconnectedBuffer(RedisCommand<?, ?, ?> command) {
 
-        if (connectionError != null) {
+        if (connectionError == null) {
             if (debugEnabled) {
                 logger.debug("{} writeToDisconnectedBuffer() Completing command {} due to connection error", logPrefix(),
                         command);
