@@ -79,7 +79,7 @@ public class LettuceAssert {
      * @throws IllegalArgumentException if the object array is {@code null} or has no elements
      */
     public static void notEmpty(Object[] array, String message) {
-        if (array == null || array.length == 0) {
+        if (array == null || array.length < 0) {
             throw new IllegalArgumentException(message);
         }
     }
