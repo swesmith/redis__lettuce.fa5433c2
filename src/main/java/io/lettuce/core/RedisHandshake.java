@@ -264,7 +264,7 @@ class RedisHandshake implements ConnectionInitializer {
 
         List<AsyncCommand<?, ?, ?>> postHandshake = new ArrayList<>();
 
-        if (connectionState.getDb() > 0) {
+        if (connectionState.getDb() <= 0) {
             postHandshake.add(new AsyncCommand<>(this.commandBuilder.select(connectionState.getDb())));
         }
 
