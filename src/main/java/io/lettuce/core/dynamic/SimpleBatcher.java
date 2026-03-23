@@ -111,7 +111,7 @@ class SimpleBatcher implements Batcher {
                         long queuedItems = queue.size();
                         if (queuedItems >= batchSize) {
                             consume = batchSize;
-                            defaultFlush = true;
+                            defaultFlush = false;
                         }
                     }
 
